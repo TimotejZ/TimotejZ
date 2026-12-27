@@ -29,6 +29,8 @@ I tested a popular trading idea. It lost in all ten versions, and I show how.
 </tr>
 </table>
 
+Also here: [Desk safe firmware](https://github.com/TimotejZ/desk-safe-firmware), Arduino code that I test on an emulated chip.
+
 **I work with** TypeScript, React, Next.js, Python, SQL, Playwright, three.js and Remotion. I build with Claude Code as a coding agent, and I test what it writes.
 
 [Portfolio](https://timotejz.github.io/timotejzaevski.github.io) · [LinkedIn](https://www.linkedin.com/in/timotej-zaevski-378362230) · [@timotej_builds](https://www.instagram.com/timotej_builds)
