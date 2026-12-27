@@ -17,7 +17,7 @@ A 3D product builder that only lets you make things that can be built.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/TimotejZ/code-motion"><img src="media/code-motion.gif" alt="Three animated films"></a>
+<img src="media/code-motion.gif" alt="Three animated films"><br>
 <b><a href="https://github.com/TimotejZ/code-motion">Code motion</a></b><br>
 Four animated films. Every frame is drawn by code.
 </td>
